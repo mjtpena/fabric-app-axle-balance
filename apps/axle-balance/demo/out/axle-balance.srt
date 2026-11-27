@@ -1,0 +1,47 @@
+1
+00:00:03,207 --> 00:00:06,708
+When the winter rush hits the loading bay, heavy pallets
+
+2
+00:00:06,708 --> 00:00:09,397
+end up at the rear and bury the first drop.
+
+3
+00:00:10,319 --> 00:00:14,586
+Axle Balance flags trips leaving within four hours that are
+
+4
+00:00:14,586 --> 00:00:18,129
+over their legal axle limit or out of LIFO order.
+
+5
+00:00:18,943 --> 00:00:21,875
+Switch to the Dig-out lens to see which pallets
+
+6
+00:00:21,875 --> 00:00:24,433
+would have to come off the trailer first.
+
+7
+00:00:25,235 --> 00:00:29,252
+One click re-slots every stop from nose to doors, moves
+
+8
+00:00:29,252 --> 00:00:34,145
+weight inside the legal ticks, and keeps fragile freight unstacked.
+
+9
+00:00:34,960 --> 00:00:37,246
+Switch to Loader view to step through
+
+10
+00:00:37,246 --> 00:00:39,780
+the bay sequence in ascending slot order.
+
+11
+00:00:40,589 --> 00:00:44,537
+At the gate, the weighbridge compares actual axle loads against
+
+12
+00:00:44,537 --> 00:00:48,109
+the prediction and flags any variance over three percent.
